@@ -73,9 +73,9 @@
 ### Comments
 | v1 API                          | v2 API                                                 | Available |
 |---------------------------------|--------------------------------------------------------|-----------|
-| `comment.appendHtml(value)`     | `client.set('comment.appendHtml', value)`     | ❌         |
-| `comment.appendMarkdown(value)` | `client.set('comment.appendMarkdown', value)` | ❌         |
-| `comment.appendText(value)`     | `client.set('comment.appendText', value)`     | ❌         |
+| `comment.appendHtml(value)`     | `client.invoke('comment.appendHtml', value)`     | ✅         |
+| `comment.appendMarkdown(value)` | `client.invoke('comment.appendMarkdown', value)` | ✅         |
+| `comment.appendText(value)`     | `client.invoke('comment.appendText', value)`     | ✅         |
 | `comment.attachments()`         | `client.get('comment.attachments')`                    | ✅         |
 | `comment.text()`                | `client.get('comment.text')`                           | ✅         |
 | `comment.text(value)`           | `client.set('comment.text', value)`           | ✅         |
