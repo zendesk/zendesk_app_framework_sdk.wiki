@@ -273,10 +273,13 @@
 ### Services
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `services.newTicket()`                          | TBD    | ❌         |
-| `services.notify(message[, kind, duration])` | TBD    | ❌         |
-| `services.notify(message[, kind, options])`                             | TBD    | ❌         |
-| `services.appsTray`            | TBD    | ❌         |
+| `services.newTicket()`                           | TBD    | ❌         |
+| `services.notify(message[, kind, duration])`     | `client.invoke('notify', message[, kind, duration])` | ✅         |
+| `services.notify(message[, kind, options])`      | `client.invoke('notify', message[, kind, options])` | ✅         |
+| `services.appsTray()`                            | `client.get('appsTray')` | ✅         |
+| `services.appsTray().isVisible()`                | `client.get('appsTray.isVisible')` | ✅         |
+| `services.appsTray().hide()`                     | `client.invoke('appsTray.hide')` | ✅         |
+| `services.appsTray().show()`                     | `client.invoke('appsTray.show')` | ✅         |
 
 ### Events
 
