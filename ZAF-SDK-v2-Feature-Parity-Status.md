@@ -134,27 +134,27 @@
 ### User
 | v1 API                        | v2 API                                             | Available |
 |-------------------------------|----------------------------------------------------|-----------|
-| `user.alias()`                | `client.get('user.alias')`                         | ✅         |
-| `user.alias(value)`           | `client.get('user.alias', value)`            | ✅        |
-| `user.avatarUrl()`            | `client.get('user.avatarUrl')`                     | ✅         |
-| `user.customField(fieldName)` | `client.get('user.customField:fieldName')`         | ✅         |
-| `user.details()`              | `client.get('user.details')`                       | ✅         |
-| `user.details(value)`         | `client.get('user.details', value)`        | ✅         |
-| `user.email()`                | `client.get('user.email')`                         | ✅         |
-| `user.externalId()`           | `client.get('user.externalId')`                    | ✅         |
-| `user.externalId(value)`      | `client.set('user.externalId', value)` | ✅         |
-| `user.groups()`               | `client.get('user.groups')`                        | ✅         |
-| `user.id()`                   | `client.get('user.id')`                            | ✅         |
-| `user.locale()`               | `client.get('user.locale')`                        | ✅         |
-| `user.name()`                 | `client.get('user.name')`                          | ✅         |
-| `user.notes()`                | `client.get('user.notes')`                         | ✅         |
-| `user.notes(value)`           | `client.get('user.notes', value)`            | ✅         |
-| `user.organizations()`        | `client.get('user.organizations')`                 | ✅         |
-| `user.role()`                 | `client.get('user.role')`                          | ✅         |
-| `user.signature()`            | `client.get('user.signature')`                     | ✅         |
-| `user.signature(value)`       | `client.get('user.signature', value)`    | ✅         |
-| `user.tags()`                 | `client.get('user.tags')`                          | ✅         |
-| `user.timeZone()`             | `client.get('user.timeZone')`                      | ✅         |
+| `user.alias()`                | `client.get('user.alias')`                         | ✅        |
+| `user.alias(value)`           | `client.set('user.alias', value)`                  | ✅        |
+| `user.avatarUrl()`            | `client.get('user.avatarUrl')`                     | ✅        |
+| `user.customField(fieldName)` | `client.get('user.customField:fieldName')`         | ✅        |
+| `user.details()`              | `client.get('user.details')`                       | ✅        |
+| `user.details(value)`         | `client.get('user.details', value)`                | ✅        |
+| `user.email()`                | `client.get('user.email')`                         | ✅        |
+| `user.externalId()`           | `client.get('user.externalId')`                    | ✅        |
+| `user.externalId(value)`      | `client.set('user.externalId', value)`             | ✅        |
+| `user.groups()`               | `client.get('user.groups')`                        | ✅        |
+| `user.id()`                   | `client.get('user.id')`                            | ✅        |
+| `user.locale()`               | `client.get('user.locale')`                        | ✅        |
+| `user.name()`                 | `client.get('user.name')`                          | ✅        |
+| `user.notes()`                | `client.get('user.notes')`                         | ✅        |
+| `user.notes(value)`           | `client.get('user.notes', value)`                  | ✅        |
+| `user.organizations()`        | `client.get('user.organizations')`                 | ✅        |
+| `user.role()`                 | `client.get('user.role')`                          | ✅        |
+| `user.signature()`            | `client.get('user.signature')`                     | ✅        |
+| `user.signature(value)`       | `client.get('user.signature', value)`              | ✅        |
+| `user.tags()`                 | `client.get('user.tags')`                          | ✅        |
+| `user.timeZone()`             | `client.get('user.timeZone')`                      | ✅        |
 
 ### Collision user
 | v1 API             | v2 API                                     | Available |
