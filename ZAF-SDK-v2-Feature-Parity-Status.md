@@ -184,11 +184,11 @@
 ### Timezone
 | v1 API                       | v2 API                                        | Available |
 |------------------------------|-----------------------------------------------|-----------|
-| `timezone.formattedOffset()` | `client.get('user.timezone.formattedOffset')` | ✅         |
-| `timezone.ianaName()`        | `client.get('user.timezone.ianaName')`        | ✅         |
-| `timezone.name()`            | `client.get('user.timezone.name')`            | ✅         |
-| `timezone.offset()`          | `client.get('user.timezone.offset')`          | ✅         |
-| `timezone.translatedName()`  | `client.get('user.timezone.translatedName')`  | ✅         |
+| `timezone.formattedOffset()` | `client.get('user.timeZone.formattedOffset')` | ✅         |
+| `timezone.ianaName()`        | `client.get('user.timeZone.ianaName')`        | ✅         |
+| `timezone.name()`            | `client.get('user.timeZone.name')`            | ✅         |
+| `timezone.offset()`          | `client.get('user.timeZone.offset')`          | ✅         |
+| `timezone.translatedName()`  | `client.get('user.timeZone.translatedName')`  | ✅         |
 
 ## Interface APIs
 
