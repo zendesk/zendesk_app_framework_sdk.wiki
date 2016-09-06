@@ -55,8 +55,8 @@
 | `ticket.requester()`                                              | `client.get('ticket.requester')`                                                 | ✅         |
 | `ticket.requester({ email: value1 [, name: value2] })`            | `client.set('ticket.requester', { email: value1 [, name: value2] })`               | ✅         |
 | `ticket.requester({ id: value })`                                 | `client.set('ticket.requester', { id: value })`                                      | ✅         |
-| `ticket.sharedWith()`                                             | `client.get('ticket.sharedWith')`                                                | ❌         |
-| `ticket.sharedWith([ { id: value } ])`                            | `client.set('ticket.sharedWith', [ { id: value } ])`                                 | ❌         |
+| `ticket.sharedWith()`                                             | `client.get('ticket.sharedWith')`                                                | ✅         |
+| `ticket.sharedWith([ { id: value } ])`                            | `client.set('ticket.sharedWith', [ { id: value } ])`                                 | ✅         |
 | `ticket.status()`                                                 | `client.get('ticket.status')`                                                    | ✅         |
 | `ticket.status(value)`                                            | `client.set('ticket.status', value)`                                            | ✅         |
 | `ticket.subject()`                                                | `client.get('ticket.subject')`                                                   | ✅         |
@@ -127,9 +127,9 @@
 ### Agreement
 | v1 API                    | v2 API                                          | Available |
 |---------------------------|-------------------------------------------------|-----------|
-| `agreement.id()`          | `client.get('ticket.sharedWith.0.id')`          | ❌         |
-| `agreement.name()`        | `client.get('ticket.sharedWith.0.name')`        | ❌         |
-| `agreement.partnerName()` | `client.get('ticket.sharedWith.0.partnerName')` | ❌         |
+| `agreement.id()`          | `client.get('ticket.sharedWith.0.id')`          | ✅         |
+| `agreement.name()`        | `client.get('ticket.sharedWith.0.name')`        | ✅         |
+| `agreement.partnerName()` | `client.get('ticket.sharedWith.0.partnerName')` | ✅         |
 
 ### User
 | v1 API                        | v2 API                                             | Available |
@@ -159,8 +159,8 @@
 ### Collision user
 | v1 API             | v2 API                                     | Available |
 |--------------------|--------------------------------------------|-----------|
-| `user.isEditing()` | `client.get('ticket.viewers.0.isEditing')` | ❌         |
-| `user.isIdle()`    | `client.get('ticket.viewers.0.isIdle')`    | ❌         |
+| `user.isEditing()` | `client.get('ticket.viewers.0.isEditing')` | ✅         |
+| `user.isIdle()`    | `client.get('ticket.viewers.0.isIdle')`    | ✅         |
 
 ### Account
 | v1 API                       | v2 API                                   | Available |
@@ -175,7 +175,7 @@
 | `brand.hasHelpCenter()` | `client.get('ticket.brand.hasHelpCenter')` | ✅         |
 | `brand.id()`            | `client.get('ticket.brand.id')`            | ✅         |
 | `brand.isActive()`      | `client.get('ticket.brand.isActive')`      | ✅         |
-| `brand.isDefault()`     | `client.get('ticket.brand.isDefault')`     | ❌         |
+| `brand.isDefault()`     | `client.get('ticket.brand.isDefault')`     | ✅         |
 | `brand.logo()`          | `client.get('ticket.brand.logo')`          | ✅     |
 | `brand.name()`          | `client.get('ticket.brand.name')`          | ✅         |
 | `brand.subdomain()`     | `client.get('ticket.brand.subdomain')`     | ✅         |
@@ -264,10 +264,10 @@
 ### Navbar and Topbar
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `this.popover('hide');`                          | TBD    | ❌         |
-| `this.popover({ width: value, height: value });` | TBD    | ❌         |
-| `this.preloadPane()`                             | TBD    | ❌         |
-| `this.setIconState(state, assetPath)`            | TBD    | ❌         |
+| `this.popover('hide');`                          | `client.invoke('popover', 'hide')`    | ✅         |
+| `this.popover({ width: value, height: value });` | `client.invoke('popover', { width: value, height: value })`    | ✅         |
+| `this.preloadPane()`                             | `client.invoke('preloadPane')`    | ✅         |
+| `this.setIconState(state, assetPath)`            | `client.invoke('setIconState', state, assetPath)`    | ✅         |
 
 
 ### Services
@@ -292,7 +292,7 @@
 #### Save hooks
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `ticket.save`                          | TBD    | ❌         |
+| `ticket.save`                          | client.on('ticket.save')    | ✅         |
 
 ### Modals
 | v1 API                                           | v2 API | Available |
@@ -302,4 +302,4 @@
 ### i18n
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `this.I18n.t('translation.key')`                          | TBD    | ❌         |
+| `this.I18n.t('translation.key')`                          | See [App Scaffold: I18n](https://github.com/zendesk/app_scaffold/blob/master/doc/i18n.md)    | ❌         |
