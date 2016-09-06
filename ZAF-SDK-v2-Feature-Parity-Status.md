@@ -292,7 +292,7 @@
 #### Save hooks
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `ticket.save`                          | client.on('ticket.save')    | ✅         |
+| `ticket.save`                          | `client.on('ticket.save', callback)`    | ✅         |
 
 ### Modals
 | v1 API                                           | v2 API | Available |
