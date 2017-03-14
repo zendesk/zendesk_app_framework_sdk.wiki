@@ -286,8 +286,8 @@
 #### Message events
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `message.eventName`                          | TBD    | ❌         |
-| `this.message(name, [data], [locations])` | TBD    | ❌         |
+| `message.eventName`                          | See [Messaging between locations](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#messaging-between-locations)    | ❌         |
+| `this.message(name, [data], [locations])` | See [Messaging between locations](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#messaging-between-locations)    | ❌         |
 
 #### Save hooks
 | v1 API                                           | v2 API | Available |
