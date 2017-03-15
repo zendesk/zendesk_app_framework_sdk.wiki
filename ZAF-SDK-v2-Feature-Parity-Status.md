@@ -21,7 +21,7 @@
 | `this.id()`             | `metadata.appId`          | ✅         |
 | `this.installationId()` | `metadata.installationId` | ✅         |
 | `this.name()`           | `metadata.settings.name`  | ✅         |
-| `this.version()`        | `metadata.version`        | ❌         |
+| `this.version()`        | `metadata.version`        | ✅         |
 
 ### Tickets
 | v1 API                                                            | v2 API                                                                           | Available |
@@ -47,7 +47,7 @@
 | `ticket.form()`                                                   | `client.get('ticket.form')`                                                      | ✅         |
 | `ticket.id()`                                                     | `client.get('ticket.id')`                                                        | ✅         |
 | `ticket.isNew()`                                                  | `client.get('ticket.isNew')`                                                     | ✅         |
-| `ticket.open()`                                                   | TBD                                                                              | ❌         |
+| `ticket.open()`                                                   | See [Support API: routeTo](https://developer.zendesk.com/apps/docs/apps-v2/support_api#routeto)                                                                              | ❌         |
 | `ticket.organization()`                                           | `client.get('ticket.organization')`                                              | ✅         |
 | `ticket.postSaveAction()`                                         | `client.get('ticket.postSaveAction')`                                            | ✅         |
 | `ticket.priority()`                                               | `client.get('ticket.priority')`                                                  | ✅         |
@@ -195,14 +195,14 @@
 ### High level
 | v1 API                                      | v2 API                                   | Available |
 |---------------------------------------------|------------------------------------------|-----------|
-| `this.$([selector])`                        | Deprecated                               | ❌         |
+| `this.$([selector])`                        | Available in [App Scaffold](https://github.com/zendesk/app_scaffold)                               | ❌         |
 | `this.assetURL(name)`                       | Deprecated                               | ❌         |
 | `this.currentLocation()`                    | `context.location`                       | ✅         |
 | `this.hide()`                               | `client.invoke('app.hide')`              | ✅         |
 | `this.organizationFields([fieldName])`          | `client.get('organizationFields:fieldName')` | ✅         |
-| `this.renderTemplate(templateName, [data])` | Deprecated                               | ❌         |
+| `this.renderTemplate(templateName, [data])` | See [App Scaffold: View](https://github.com/zendesk/app_scaffold/blob/master/doc/view.md#viewrendertemplatename-data)                               | ❌         |
 | `this.show()`                               | `client.invoke('app.show')`              | ✅         |
-| `this.switchTo(templateName, [data])`       | Deprecated                               | ❌         |
+| `this.switchTo(templateName, [data])`       | See [App Scaffold: View](https://github.com/zendesk/app_scaffold/blob/master/doc/view.md#viewswitchtoname-data)                               | ❌         |
 | `this.ticketFields([fieldName])`                 | `client.get('ticketFields:fieldName')`        | ✅         |
 | `this.userFields([fieldName])`                   | `client.get('userFields:fieldName')`       | ✅         |
 | `this.visible()`                            | `client.get('app.visible')`              | ✅         |
@@ -273,7 +273,7 @@
 ### Services
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `services.newTicket()`                           | TBD    | ❌         |
+| `services.newTicket()`                           | See [Support API: routeTo](https://developer.zendesk.com/apps/docs/apps-v2/support_api#routeto)    | ❌         |
 | `services.notify(message[, kind, duration])`     | `client.invoke('notify', message[, kind, duration])` | ✅         |
 | `services.notify(message[, kind, options])`      | `client.invoke('notify', message[, kind, options])` | ✅         |
 | `services.appsTray()`                            | `client.get('appsTray')` | ✅         |
@@ -286,8 +286,8 @@
 #### Message events
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `message.eventName`                          | See [Messaging between locations](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#messaging-between-locations)    | ❌         |
-| `this.message(name, [data], [locations])` | See [Messaging between locations](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#messaging-between-locations)    | ❌         |
+| `message.eventName`                          | See [Messaging between locations](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#messaging-between-locations)    | ✅         |
+| `this.message(name, [data], [locations])` | See [Messaging between locations](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#messaging-between-locations)    | ✅         |
 
 #### Save hooks
 | v1 API                                           | v2 API | Available |
@@ -297,7 +297,7 @@
 ### Modals
 | v1 API                                           | v2 API | Available |
 |--------------------------------------------------|--------|-----------|
-| `this.$('#myModal').modal(options)`                          | TBD    | ❌         |
+| `this.$('#myModal').modal(options)`                          | See [Modal dialogs](https://developer.zendesk.com/apps/docs/apps-v2/using_sdk#modal-dialogs)    | ✅         |
 
 ### i18n
 | v1 API                                           | v2 API | Available |
