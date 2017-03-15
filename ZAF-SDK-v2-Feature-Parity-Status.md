@@ -123,7 +123,6 @@
 | `organization.sharedTickets()`        | `client.get('organization.sharedTickets')`          | ✅         |
 | `organization.tags()`                 | `client.get('organization.tags')`                   | ✅         |
 
-
 ### Agreement
 | v1 API                    | v2 API                                          | Available |
 |---------------------------|-------------------------------------------------|-----------|
@@ -169,7 +168,7 @@
 | `currentAccount.subdomain()` | `client.get('currentAccount.subdomain')` | ✅         |
 | `currentAccount.timeZone()`  | `client.get('currentAccount.timeZone')`  | ✅         |
 
-###Brand
+### Brand
 | v1 API                  | v2 API                                     | Available |
 |-------------------------|--------------------------------------------|-----------|
 | `brand.hasHelpCenter()` | `client.get('ticket.brand.hasHelpCenter')` | ✅         |
