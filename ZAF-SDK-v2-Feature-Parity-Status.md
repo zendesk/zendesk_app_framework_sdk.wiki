@@ -195,7 +195,7 @@
 | v1 API                                      | v2 API                                   | Available |
 |---------------------------------------------|------------------------------------------|-----------|
 | `this.$([selector])`                        | Available in [App Scaffold](https://github.com/zendesk/app_scaffold)                               | ❌         |
-| `this.assetURL(name)`                       | Deprecated                               | ❌         |
+| `this.assetURL(name)`                       | `client.get('assetURL:name')`                               | ✅         |
 | `this.currentLocation()`                    | `context.location`                       | ✅         |
 | `this.hide()`                               | `client.invoke('app.hide')`              | ✅         |
 | `this.organizationFields([fieldName])`          | `client.get('organizationFields:fieldName')` | ✅         |
