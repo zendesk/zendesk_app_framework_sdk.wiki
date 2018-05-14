@@ -266,7 +266,7 @@
 | `this.popover('hide');`                          | `client.invoke('popover', 'hide')`    | ✅         |
 | `this.popover({ width: value, height: value });` | `client.invoke('popover', { width: value, height: value })`    | ✅         |
 | `this.preloadPane()`                             | `client.invoke('preloadPane')`    | ✅         |
-| `this.setIconState(state, assetPath)`            | `client.invoke('setIconState', state, assetPath)`    | ✅         |
+| `this.setIconState(state, assetPath)`            | App icon state is now managed by the Apps framework    | ❌          |
 
 
 ### Services
